@@ -1,1 +1,1 @@
-© Copyright <script>document.write(new Date().getFullYear());</script> | ROBIN VAN HOUTEN <i class="fas fa-heart"></i>
+© Copyright 2021 | ROBIN VAN HOUTEN
